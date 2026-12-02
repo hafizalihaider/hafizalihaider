@@ -22,6 +22,8 @@
 
 # About Me
 
+<div align="justify">
+
 I am **Muhammad Ali Haider**, a **Mechatronics Engineering student at the University of Engineering and Technology (UET) Lahore**.
 
 I am interested in the intersection of **robotics, embedded systems, control, artificial intelligence, and mechanical design**.
@@ -30,7 +32,8 @@ My current work is focused on building strong foundations in **programming, elec
 
 I am particularly interested in how **intelligent algorithms can be integrated with physical systems** to create autonomous and adaptive machines.
 
----
+</div>
+
 
 # Education
 
