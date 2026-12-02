@@ -1,24 +1,22 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&text=Muhammad%20Ali%20Haider&fontSize=48&fontAlignY=38&desc=Mechatronics%20Engineering%20%7C%20Robotics%20%7C%20Intelligent%20Systems&descAlignY=60&animation=fadeIn"/>
+![Muhammad Ali Haider - Mechatronics Engineering, Robotics, and Intelligent Systems](https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&text=Muhammad%20Ali%20Haider&fontSize=48&fontAlignY=38&desc=Mechatronics%20Engineering%20%7C%20Robotics%20%7C%20Intelligent%20Systems&descAlignY=60&animation=fadeIn)
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=900&center=true&vCenter=true&width=850&height=50&lines=Mechatronics+Engineering+Student;Building+Robotic+%26+Embedded+Systems;Exploring+Intelligent+Engineering;Developing+Foundations+for+Research"/>
 
 <br>
 
-<a href="https://github.com/hafizalihaider">
-<img src="https://img.shields.io/badge/GitHub-hafizalihaider-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
 <a href="https://www.linkedin.com/in/muhammad-ali-h-38416b282">
 <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/ali.haider1942/">
+<img src="https://img.shields.io/badge/Instagram-ali.haider1942-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 <a href="mailto:hafizalihaider1942@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
-</div>
 
 ---
 
@@ -219,7 +217,7 @@ The system uses an infrared sensor array to obtain feedback from the environment
 <td>
 <a href="./assets/decodelab-certificate.png">Certificate</a>
 &nbsp;|&nbsp;
-<a href="./assets/decodelab-lor.png">Letter of Recommendation</a>
+<a href="./assets/decodelab-lor.jpg">Letter of Recommendation</a>
 </td>
 </tr>
 
@@ -250,7 +248,7 @@ The system uses an infrared sensor array to obtain feedback from the environment
 <td>British Airways / Forage</td>
 <td>Completed</td>
 <td>
-<a href="./assets/british-airways.png">Credential</a>
+<a href="./assets/british-airways.png">Certificate</a>
 </td>
 </tr>
 
@@ -259,7 +257,16 @@ The system uses an infrared sensor array to obtain feedback from the environment
 <td>Resolve / SUPARCO</td>
 <td>Completed</td>
 <td>
-<a href="./assets/space-camp-certficate.png">Credential</a>
+<a href="./assets/space-camp-certficate.png">Certificate</a>
+</td>
+</tr>
+
+<tr>
+<td>Satellite Remote Sensing Online Course</td>
+<td>NASA ARSET</td>
+<td>Completed</td>
+<td>
+<a href="./assets/nasa-satellite-remote-sensing.png">Certificate</a>
 </td>
 </tr>
 
