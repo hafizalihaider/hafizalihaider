@@ -1,4 +1,4 @@
-<div align="center">
+# Muhammad Ali Haider
 
 ![Muhammad Ali Haider - Mechatronics Engineering, Robotics, and Intelligent Systems](https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&text=Muhammad%20Ali%20Haider&fontSize=48&fontAlignY=38&desc=Mechatronics%20Engineering%20%7C%20Robotics%20%7C%20Intelligent%20Systems&descAlignY=60&animation=fadeIn)
 
@@ -367,12 +367,12 @@ I am currently focused on developing the **mathematical, programming, and engine
 
 <div align="center">
 
-<a href="https://github.com/hafizalihaider">
-<img src="https://img.shields.io/badge/GitHub-hafizalihaider-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
 <a href="https://www.linkedin.com/in/muhammad-ali-h-38416b282">
 <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/ali.haider1942/">
+<img src="https://img.shields.io/badge/Instagram-ali.haider1942-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 <a href="mailto:hafizalihaider1942@gmail.com">
